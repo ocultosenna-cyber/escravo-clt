@@ -1,8 +1,8 @@
 {
- "versao": "1.20.8",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.20.8/Instalar.Escravo.CLT.exe",
- "tamanho": 191048903,
- "sha256": "bc9e942fe8e0b3c455e0d42086fbb913e90d7b90477214618f61428f8f4db017",
- "notas": "Novo: Acesso pela rede (em Configurações). Liga e outros PCs da mesma rede usam o programa pelo Chrome, com um código de 6 números — enviam o vídeo, acompanham o reel e baixam o resultado. O reel é feito neste PC. Tela ajustada para navegador estreito e celular.",
- "publicado": "2026-11-30 11:31"
+ "versao": "1.20.9",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.20.9/Instalar.Escravo.CLT.exe",
+ "tamanho": 191059103,
+ "sha256": "b646f9dace19bae452b64fc4afcf7a913f4c5c620c6371f3da867a1e883f2f42",
+ "notas": "Acesso pela rede: quem entra pelo navegador não vê mais o 'Fazer reel' (só Radar, Termômetro e Câmara). Configurações mostram também o endereço pelo nome do PC, para quando o número (IP) mudar.",
+ "publicado": "2026-11-30 11:38"
 }

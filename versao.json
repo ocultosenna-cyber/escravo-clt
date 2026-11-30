@@ -1,8 +1,8 @@
 {
- "versao": "1.22.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.22.0/Instalar.Escravo.CLT.exe",
- "tamanho": 193395256,
- "sha256": "d81e79011403a3087bf83d03c0e341c6dc73a7012685d1182d0494611b20f069",
- "notas": "Novo: aba Fazer post (cola o link da notícia e sai o post pronto com legenda; botão Fazer post no Radar). Aviso de quem conecta pela rede, layout próprio para celular e a Câmara como primeira aba e tela inicial.",
- "publicado": "2026-11-30 16:29"
+ "versao": "1.23.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.23.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 201834162,
+ "sha256": "62e3d1fab33dacfebeb05bccd307f9952cb8f7499ad38af04d7f8693705b7a13",
+ "notas": "Fazer post com Claude Haiku (opcional): textos melhores e a IA confere se as fotos têm a ver com a notícia. Fotos de dentro da matéria. Notícia com políticos: montagem automática com fotos reais (quem fica de fora em preto e branco). Rede: fica logado no celular/PC, reconhece o aparelho e opção de apagar registros.",
+ "publicado": "2026-11-30 17:58"
 }

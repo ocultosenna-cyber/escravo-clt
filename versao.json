@@ -1,8 +1,8 @@
 {
- "versao": "1.21.4",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.21.4/Instalar.Escravo.CLT.exe",
- "tamanho": 193269010,
- "sha256": "4072a29f3a11c37f90bb53e9c6f6ddcd1ab9ced080ee863011c304a5f418cb72",
- "notas": "Aba Termômetro virou Mapa de Atuação; pino abre o PDF da indicação; mapa começa no ano mais recente (filtro de ano)",
- "publicado": "2026-11-30 14:34"
+ "versao": "1.22.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.22.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 193395256,
+ "sha256": "d81e79011403a3087bf83d03c0e341c6dc73a7012685d1182d0494611b20f069",
+ "notas": "Novo: aba Fazer post (cola o link da notícia e sai o post pronto com legenda; botão Fazer post no Radar). Aviso de quem conecta pela rede, layout próprio para celular e a Câmara como primeira aba e tela inicial.",
+ "publicado": "2026-11-30 16:29"
 }

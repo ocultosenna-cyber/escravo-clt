@@ -1,8 +1,8 @@
 {
- "versao": "1.21.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.21.0/Instalar.Escravo.CLT.exe",
- "tamanho": 191060696,
- "sha256": "722fed26f229da80689efca5aab91a6fc1f29a420ebce32e0bf05ec04753eb28",
- "notas": "Acesso pela rede: quem entra digita o nome; o navegador fica lembrado (não precisa digitar o código de novo, nem quando o programa reinicia). Nas Configurações aparece quem entrou, de qual IP e quando, com botão Bloquear. 'Novo código' derruba todo mundo.",
- "publicado": "2026-11-30 11:53"
+ "versao": "1.21.1",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.21.1/Instalar.Escravo.CLT.exe",
+ "tamanho": 191057826,
+ "sha256": "071bb80146877f4773423faa594ae3ca860d9eea0e3fcee393d6f082e5ccc868",
+ "notas": "Busca da aba Câmara acha o protocolo digital digitado junto (ex.: CMCPR202612122)",
+ "publicado": "2026-11-30 13:22"
 }

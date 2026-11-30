@@ -1,8 +1,8 @@
 {
- "versao": "1.23.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.23.0/Instalar.Escravo.CLT.exe",
- "tamanho": 201834162,
- "sha256": "62e3d1fab33dacfebeb05bccd307f9952cb8f7499ad38af04d7f8693705b7a13",
- "notas": "Fazer post com Claude Haiku (opcional): textos melhores e a IA confere se as fotos têm a ver com a notícia. Fotos de dentro da matéria. Notícia com políticos: montagem automática com fotos reais (quem fica de fora em preto e branco). Rede: fica logado no celular/PC, reconhece o aparelho e opção de apagar registros.",
- "publicado": "2026-11-30 17:58"
+ "versao": "1.24.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.24.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 201868287,
+ "sha256": "b0ca7022a0cb8a49734d30e65d41bd5926fcaa8b1c03986ff9cfe0192083d446",
+ "notas": "Fazer post: notícia sem político pode ganhar imagem ilustrativa gerada por IA (Cloudflare, grátis por dia), nunca com pessoa real ou criança. Instruções da Claude mais detalhadas para a montagem dos políticos.",
+ "publicado": "2026-11-30 18:33"
 }

@@ -1,8 +1,8 @@
 {
- "versao": "1.21.3",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.21.3/Instalar.Escravo.CLT.exe",
- "tamanho": 193254723,
- "sha256": "fc79c39ad13c3c861e1fe490751b5d8e981d3a9fbedb4137ccb1f10b6401c942",
- "notas": "Termômetro: mapa satélite, pinos clicáveis no lugar da mancha (na casa pelo número, rua, bairro e linha de ônibus) com Ver indicação e Requerimento",
- "publicado": "2026-11-30 14:21"
+ "versao": "1.21.4",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.21.4/Instalar.Escravo.CLT.exe",
+ "tamanho": 193269010,
+ "sha256": "4072a29f3a11c37f90bb53e9c6f6ddcd1ab9ced080ee863011c304a5f418cb72",
+ "notas": "Aba Termômetro virou Mapa de Atuação; pino abre o PDF da indicação; mapa começa no ano mais recente (filtro de ano)",
+ "publicado": "2026-11-30 14:34"
 }

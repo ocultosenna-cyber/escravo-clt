@@ -1,8 +1,8 @@
 {
- "versao": "1.20.9",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.20.9/Instalar.Escravo.CLT.exe",
- "tamanho": 191059103,
- "sha256": "b646f9dace19bae452b64fc4afcf7a913f4c5c620c6371f3da867a1e883f2f42",
- "notas": "Acesso pela rede: quem entra pelo navegador não vê mais o 'Fazer reel' (só Radar, Termômetro e Câmara). Configurações mostram também o endereço pelo nome do PC, para quando o número (IP) mudar.",
- "publicado": "2026-11-30 11:38"
+ "versao": "1.21.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.21.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 191060696,
+ "sha256": "722fed26f229da80689efca5aab91a6fc1f29a420ebce32e0bf05ec04753eb28",
+ "notas": "Acesso pela rede: quem entra digita o nome; o navegador fica lembrado (não precisa digitar o código de novo, nem quando o programa reinicia). Nas Configurações aparece quem entrou, de qual IP e quando, com botão Bloquear. 'Novo código' derruba todo mundo.",
+ "publicado": "2026-11-30 11:53"
 }

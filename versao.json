@@ -1,8 +1,8 @@
 {
- "versao": "1.25.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.25.0/Instalar.Escravo.CLT.exe",
- "tamanho": 201855588,
- "sha256": "f7d17edd9cc2c408d2dceef2c4d328a94bd208e4d3347aed9e75649cb5617a1b",
- "notas": "1.25.0: radar com link do portal, Em alta com botao de post, zoom da capa corrigido, botao Mover (foto, titulo, tarja, subtitulo), criar imagem com IA sempre que marcado",
- "publicado": "2026-12-01 10:38"
+ "versao": "1.25.1",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.25.1/Instalar.Escravo.CLT.exe",
+ "tamanho": 201836351,
+ "sha256": "ede28127304e34b3d140843964aa5763566fecfd7fe958ce2348195b5a8100c5",
+ "notas": "1.25.1: o mapa nao fica mais por cima da janela de Configuracoes",
+ "publicado": "2026-12-01 10:55"
 }

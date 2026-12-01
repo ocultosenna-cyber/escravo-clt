@@ -1,8 +1,8 @@
 {
- "versao": "1.25.1",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.25.1/Instalar.Escravo.CLT.exe",
- "tamanho": 201836351,
- "sha256": "ede28127304e34b3d140843964aa5763566fecfd7fe958ce2348195b5a8100c5",
- "notas": "1.25.1: o mapa nao fica mais por cima da janela de Configuracoes",
- "publicado": "2026-12-01 10:55"
+ "versao": "1.25.2",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.25.2/Instalar.Escravo.CLT.exe",
+ "tamanho": 201849215,
+ "sha256": "2cd5a9e1ef6cdff9f8d120a6615639194e8b3e51351d4835af326e86413a4747",
+ "notas": "1.25.2: post sem barras - arraste e aumente qualquer pedaço na prévia (foto, manchete, número, logo...); rodinha aumenta/diminui; foto deitada anda para os lados",
+ "publicado": "2026-12-01 11:58"
 }

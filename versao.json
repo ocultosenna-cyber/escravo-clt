@@ -1,8 +1,8 @@
 {
- "versao": "1.27.1",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.27.1/Instalar.Escravo.CLT.exe",
- "tamanho": 202759233,
- "sha256": "2f81f1a198e42098c908a0d77bf4cbc357bd3371d7a0f8518b4684480f4636ca",
- "notas": "Diários Oficiais: escolher as datas (De/Até), ver e baixar o PDF de cada diário. Câmara → Geral: histórico dos relatórios gerados (cada relatório fica guardado com data e hora).",
- "publicado": "2026-12-01 14:48"
+ "versao": "1.28.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.28.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 203332595,
+ "sha256": "3ba46eab526f16632408ba88df39d262e21c39b32c80aad86b22ba34871b1782",
+ "notas": "Post carrossel anual das emendas impositivas (Câmara → Emendas → Gerar post anual: capa com a foto dela, tabela, uma página por secretaria com fotos dos lugares, fechamento 'Salve este post'). Diários Oficiais: botões Diário Executivo e Diário Legislativo mostram as datas disponíveis e abrem o PDF com um clique.",
+ "publicado": "2026-12-01 17:10"
 }

@@ -1,8 +1,8 @@
 {
- "versao": "1.26.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.26.0/Instalar.Escravo.CLT.exe",
- "tamanho": 202734963,
- "sha256": "7e252581191949a87700d42eb612f4eefde8a9e88d1a1c03feb6759f69fd3bab",
- "notas": "1.26.0: relatório em PDF da vereadora (aba Câmara → Geral) e aba Emendas impositivas (quanto tem, quanto mandou, pra onde e pra quê).",
- "publicado": "2026-12-01 13:44"
+ "versao": "1.27.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.27.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 202769297,
+ "sha256": "772eb975ff795de5274b6a90c0c12dc8dede7ffe20f0f6f87d15d0501c42be7a",
+ "notas": "Câmara → Diários Oficiais (novo, PRO): resumo dos Diários Oficiais da Prefeitura e da Câmara, alertas sobre a vereadora (nome, Sousas, Joaquim Egídio e as matérias dela) e Tracker de nomes/palavras com data, trecho e PDF.",
+ "publicado": "2026-12-01 14:04"
 }

@@ -1,8 +1,8 @@
 {
- "versao": "1.27.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.27.0/Instalar.Escravo.CLT.exe",
- "tamanho": 202769297,
- "sha256": "772eb975ff795de5274b6a90c0c12dc8dede7ffe20f0f6f87d15d0501c42be7a",
- "notas": "Câmara → Diários Oficiais (novo, PRO): resumo dos Diários Oficiais da Prefeitura e da Câmara, alertas sobre a vereadora (nome, Sousas, Joaquim Egídio e as matérias dela) e Tracker de nomes/palavras com data, trecho e PDF.",
- "publicado": "2026-12-01 14:04"
+ "versao": "1.27.1",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.27.1/Instalar.Escravo.CLT.exe",
+ "tamanho": 202759233,
+ "sha256": "2f81f1a198e42098c908a0d77bf4cbc357bd3371d7a0f8518b4684480f4636ca",
+ "notas": "Diários Oficiais: escolher as datas (De/Até), ver e baixar o PDF de cada diário. Câmara → Geral: histórico dos relatórios gerados (cada relatório fica guardado com data e hora).",
+ "publicado": "2026-12-01 14:48"
 }

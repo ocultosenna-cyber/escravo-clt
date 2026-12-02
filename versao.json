@@ -1,8 +1,8 @@
 {
- "versao": "1.30.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.30.0/Instalar.Escravo.CLT.exe",
- "tamanho": 203380328,
- "sha256": "494253e43353a8cdf208f544e7dea498df1ce3d5cadb006cb226a5086f51f094",
- "notas": "Câmara: nova sub-aba Comparação (Debora × outro vereador ou ranking com todos os vereadores em exercício; por mandato, ano ou mês, nota de 0 a 100). Layout: cartões do alto e sub-abas da Câmara cabem sem cortar; vários ajustes de alinhamento.",
- "publicado": "2026-12-02 15:24"
+ "versao": "1.30.1",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.30.1/Instalar.Escravo.CLT.exe",
+ "tamanho": 203360256,
+ "sha256": "b8923efe6f4ac21f18196f81641880b5405d2629093da378b0c495587904a833",
+ "notas": "Comparação: projetos com relevância. Homenagens (títulos, medalhas, nomes de rua, datas) pesam menos; novo item 'Viraram lei' (peso 4).",
+ "publicado": "2026-12-02 15:39"
 }

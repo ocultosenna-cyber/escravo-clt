@@ -1,8 +1,8 @@
 {
- "versao": "1.28.1",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.28.1/Instalar.Escravo.CLT.exe",
- "tamanho": 203330974,
- "sha256": "336c9260ef3d61a9df13cbea3371a5c03cbd0ccd93f625bb76b0e944e3d6c72c",
- "notas": "Correção: a janela do Gerar post anual agora rola até o fim, o botão Gerar imagens fica fixo no alto e os campos seguem o visual escuro.",
- "publicado": "2026-12-01 17:34"
+ "versao": "1.29.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.29.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 203341623,
+ "sha256": "98293a90ea741b45356bc7427ee85acd41ba8ae998c34c2e6fe968b8f0736712",
+ "notas": "Acesso pela rede com usuário e senha (criados no Painel Admin; na 1ª entrada a pessoa cria a senha), nome no alto e botão Sair. Diários: cada login tem o próprio Tracker, a aba Alertas saiu e a busca é só pelo Tracker; ✕ em cada termo e botão Limpar Tracker.",
+ "publicado": "2026-12-02 11:44"
 }

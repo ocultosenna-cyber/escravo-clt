@@ -1,8 +1,8 @@
 {
- "versao": "1.29.0",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.29.0/Instalar.Escravo.CLT.exe",
- "tamanho": 203341623,
- "sha256": "98293a90ea741b45356bc7427ee85acd41ba8ae998c34c2e6fe968b8f0736712",
- "notas": "Acesso pela rede com usuário e senha (criados no Painel Admin; na 1ª entrada a pessoa cria a senha), nome no alto e botão Sair. Diários: cada login tem o próprio Tracker, a aba Alertas saiu e a busca é só pelo Tracker; ✕ em cada termo e botão Limpar Tracker.",
- "publicado": "2026-12-02 11:44"
+ "versao": "1.30.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.30.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 203380328,
+ "sha256": "494253e43353a8cdf208f544e7dea498df1ce3d5cadb006cb226a5086f51f094",
+ "notas": "Câmara: nova sub-aba Comparação (Debora × outro vereador ou ranking com todos os vereadores em exercício; por mandato, ano ou mês, nota de 0 a 100). Layout: cartões do alto e sub-abas da Câmara cabem sem cortar; vários ajustes de alinhamento.",
+ "publicado": "2026-12-02 15:24"
 }

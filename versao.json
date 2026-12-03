@@ -1,8 +1,8 @@
 {
- "versao": "1.30.1",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.30.1/Instalar.Escravo.CLT.exe",
- "tamanho": 203360256,
- "sha256": "b8923efe6f4ac21f18196f81641880b5405d2629093da378b0c495587904a833",
- "notas": "Comparação: projetos com relevância. Homenagens (títulos, medalhas, nomes de rua, datas) pesam menos; novo item 'Viraram lei' (peso 4).",
- "publicado": "2026-12-02 15:39"
+ "versao": "1.30.2",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.30.2/Instalar.Escravo.CLT.exe",
+ "tamanho": 203377358,
+ "sha256": "9ba39a301adafa041d83b8e9286ed9c456ea0bc70c4c188d8560fca763202d89",
+ "notas": "Acesso pela rede: PDF, pasta ou link (relatório, diário oficial, requerimento, post das emendas) agora abre no navegador de quem pediu pela rede, e nada abre no PC principal.",
+ "publicado": "2026-12-03 12:23"
 }

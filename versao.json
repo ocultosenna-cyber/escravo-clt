@@ -1,8 +1,8 @@
 {
- "versao": "1.30.2",
- "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.30.2/Instalar.Escravo.CLT.exe",
- "tamanho": 203377358,
- "sha256": "9ba39a301adafa041d83b8e9286ed9c456ea0bc70c4c188d8560fca763202d89",
- "notas": "Acesso pela rede: PDF, pasta ou link (relatório, diário oficial, requerimento, post das emendas) agora abre no navegador de quem pediu pela rede, e nada abre no PC principal.",
- "publicado": "2026-12-03 12:23"
+ "versao": "1.31.0",
+ "url": "https://github.com/ocultosenna-cyber/escravo-clt/releases/download/v1.31.0/Instalar.Escravo.CLT.exe",
+ "tamanho": 203405825,
+ "sha256": "d9717ae66460884f89cadce6fbadf90db98e3fbe283806369d39b8b457c095f4",
+ "notas": "Aba E-mail (Outlook só leitura, separada por assunto, Respondidos; pela rede só quem for liberado). Tracker: Ver PDF abre na página com o termo marcado. Emendas: sem a caixa da cota.",
+ "publicado": "2026-12-03 15:49"
 }
